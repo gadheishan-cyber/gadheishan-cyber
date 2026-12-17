@@ -7,6 +7,7 @@
   <a href="https://leetcode.com/u/a4fi7ddotw/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
+## About Me
 I'm a second-year B.Tech Computer Science student at MIT WPU, India, focused on backend development. I'm also Tech Head at Biztech.
 
 - **Building:** an Expense Tracker
@@ -30,7 +31,7 @@ A game where players build a pitch from tech, industry and constraint cards, and
 A car that follows a taped track using video processed on a laptop.
 
 ```
-ESP32-CAM ──MJPEG──▶ Python (lane detection) ──UDP──▶ ESP32 ──▶ Arduino + L298N
+ESP32-CAM ──▶ MJPEG ──▶ Python (lane detection) ──▶ UDP ──▶ ESP32 ──▶ Arduino + L298N
 ```
 
 - Fixed stream freezes with a custom MJPEG parser that uses real socket timeouts
