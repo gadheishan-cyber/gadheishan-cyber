@@ -11,11 +11,16 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-profile-stats   # one run at a time
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # start from the latest commit
 
       - name: Streak card
         uses: DenverCoder1/github-readme-streak-stats@v1
