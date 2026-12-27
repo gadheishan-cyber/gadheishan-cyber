@@ -47,10 +47,10 @@ ESP32-CAM ──▶ MJPEG ──▶ Python (lane detection) ──▶ UDP ──
 ## GitHub stats
 
 <p align="center">
-  <img width="47.8%" src="https://github-readme-stats.vercel.app/api?username=gadheishan-cyber&show_icons=true&locale=en" alt="GitHub stats">
-  <img width="50.6%" src="https://github-readme-streak-stats.herokuapp.com/?user=gadheishan-cyber" alt="GitHub contribution streak">
+  <img width="47.8%" src="https://github-stats-extended.vercel.app/api?username=gadheishan-cyber&show_icons=true&locale=en" alt="GitHub stats">
+  <img width="50.6%" src="https://streak-stats.demolab.com/?user=gadheishan-cyber" alt="GitHub contribution streak">
 </p>
 
 <p align="center">
-  <img width="35%" src="https://github-readme-stats.vercel.app/api/top-langs?username=gadheishan-cyber&show_icons=true&locale=en&layout=compact" alt="Most used languages">
+  <img width="35%" src="https://github-stats-extended.vercel.app/api/top-langs?username=gadheishan-cyber&show_icons=true&locale=en&layout=compact" alt="Most used languages">
 </p>
